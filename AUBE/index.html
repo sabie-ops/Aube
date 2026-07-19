@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AUBE</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header>
+
+    <nav>
+
+        <ul class="nav-links">
+            <li><a href="#home" data-i18n="navHome">Accueil</a></li>
+            <li><a href="#about" data-i18n="navAbout">À propos</a></li>
+            <li><a href="#contact" data-i18n="navContact">Contact</a></li>
+        </ul>
+
+        <div class="language-switch">
+            <button id="fr-btn" class="active">FR</button>
+            <button id="en-btn">EN</button>
+        </div>
+
+    </nav>
+
+</header>
+
+<!-- ================= HERO ================= -->
+
+<section class="hero" id="home">
+
+    <img src="./images/Capture d'écran 2026-07-08 224723.png"
+         alt="Logo AUBE"
+         id="logo">
+
+</section>
+
+<!-- ================= ABOUT ================= -->
+
+<section class="about" id="about">
+
+    <h2 data-i18n="aboutTitle">AUBE</h2>
+
+    <h3 data-i18n="heroTitle">
+        Accélérez votre transformation.
+    </h3>
+
+    <p data-i18n="aboutParagraph1">
+        Nous accompagnons les entreprises...
+    </p>
+
+    <p data-i18n="aboutParagraph2">
+        Notre expertise repose...
+    </p>
+
+</section>
+
+<!-- ================= APPROACH ================= -->
+
+<section class="approach">
+
+    <h2 data-i18n="approachTitle">
+        Notre approche
+    </h2>
+
+    <p data-i18n="approachIntro">
+        Chaque projet est unique...
+    </p>
+
+    <ul>
+
+        <li data-i18n="approach1"></li>
+
+        <li data-i18n="approach2"></li>
+
+        <li data-i18n="approach3"></li>
+
+        <li data-i18n="approach4"></li>
+
+        <li data-i18n="approach5"></li>
+
+    </ul>
+
+    <p data-i18n="approachConclusion"></p>
+
+</section>
+
+<!-- ================= NETWORK ================= -->
+
+<section class="network">
+
+    <h2 data-i18n="networkTitle">
+        Un réseau international
+    </h2>
+
+    <p data-i18n="networkText"></p>
+
+</section>
+
+<!-- ================= SERVICES ================= -->
+
+<section class="services">
+
+    <h2 data-i18n="servicesTitle">
+        Nos domaines d'intervention
+    </h2>
+
+    <ul>
+
+        <li data-i18n="services1"></li>
+        <li data-i18n="services2"></li>
+        <li data-i18n="services3"></li>
+        <li data-i18n="services4"></li>
+        <li data-i18n="services5"></li>
+        <li data-i18n="services6"></li>
+        <li data-i18n="services7"></li>
+        <li data-i18n="services8"></li>
+
+    </ul>
+
+    <p data-i18n="servicesConclusion"></p>
+
+</section>
+
+<!-- ================= PARTNERS ================= -->
+<!-- 
+<section class="partners">
+
+    <h2 data-i18n="partners">
+        Nos partenaires
+    </h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <img src="images/tknik.png" alt="TKNIK">
+            <p>TKNIK</p>
+        </div>
+
+        <div class="card">
+            <img src="images/tractafric.png" alt="Tractafric">
+            <p>Tractafric</p>
+        </div>
+
+        <div class="card">
+            <img src="images/spotlight.png" alt="Spotlight Medical">
+            <p>Spotlight Medical</p>
+        </div>
+
+    </div>
+
+</section> -->
+
+<!-- ================= CONTACT ================= -->
+
+<section class="contact" id="contact">
+
+    <h2 data-i18n="contact">
+        Contact
+    </h2>
+
+    <form>
+
+        <input
+            id="lastname"
+            type="text"
+            placeholder="Nom"
+            data-placeholder="lastname">
+
+        <input
+            id="firstname"
+            type="text"
+            placeholder="Prénom"
+            data-placeholder="firstname">
+
+        <input
+            id="email"
+            type="email"
+            placeholder="E-mail"
+            data-placeholder="email">
+
+        <textarea
+            id="message"
+            placeholder="Message"
+            data-placeholder="message"></textarea>
+
+        <button
+            id="send-btn"
+            type="submit"
+            data-i18n="send">
+            Envoyer
+        </button>
+
+    </form>
+
+    <p class="mail" data-i18n="footerText">
+        POUR PLUS D'INFORMATION CONTACTER<br>
+        direction-generale@e-aube.fr
+    </p>
+
+</section>
+
+<footer>
+
+    <p>
+        © 2025 AUBE. Tous droits réservés.
+    </p>
+
+</footer>
+
+<script src="toggleswitch.js"></script>
+
+</body>
+</html>

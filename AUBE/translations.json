@@ -1,0 +1,111 @@
+{
+  "fr": {
+    "navHome": "Accueil",
+    "navAbout": "À propos",
+    "navContact": "Contact",
+
+    "aboutTitle": "AUBE",
+    "heroTitle": "Accélérez votre transformation.",
+
+    "aboutParagraph1": "Nous accompagnons les entreprises, les institutions et les organisations dans leur transformation stratégique et digitale en proposant des solutions innovantes adaptées aux enjeux de leur secteur d'activité.",
+
+    "aboutParagraph2": "Notre expertise repose sur une approche multidisciplinaire combinant conseil stratégique, innovation technologique, développement commercial et accompagnement opérationnel.",
+
+    "approachTitle": "Notre approche",
+    "approachIntro": "Chaque projet est unique. Nous privilégions une approche basée sur :",
+
+    "approach1": "L'écoute des besoins de nos clients",
+    "approach2": "Une analyse stratégique approfondie",
+    "approach3": "Des solutions pragmatiques et innovantes",
+    "approach4": "Un accompagnement personnalisé",
+    "approach5": "Des résultats mesurables",
+
+    "approachConclusion": "Notre engagement est de construire des partenariats durables fondés sur la confiance, l'excellence et l'innovation.",
+
+    "networkTitle": "Un réseau international",
+    "networkText": "Grâce à notre réseau de partenaires internationaux, nous facilitons les échanges commerciaux entre l'Europe, l'Afrique, le Moyen-Orient et l'Asie.",
+
+    "servicesTitle": "Nos domaines d'intervention",
+
+    "services1": "Santé numérique (Digital Health)",
+    "services2": "Solutions de télémédecine",
+    "services3": "Systèmes d'information hospitaliers",
+    "services4": "Dispositifs médicaux",
+    "services5": "Physique médicale et imagerie",
+    "services6": "Accompagnement réglementaire et qualité",
+    "services7": "Projets d'innovation en santé",
+    "services8": "Mise en relation avec des partenaires industriels",
+
+    "servicesConclusion": "Notre objectif est de contribuer à une médecine plus performante, plus accessible et centrée sur le patient.",
+
+    "partners": "Nos partenaires",
+
+    "contact": "Contact",
+
+    "lastname": "Nom",
+    "firstname": "Prénom",
+    "email": "E-mail",
+    "message": "Message",
+
+    "send": "Envoyer",
+
+    "footerText": "POUR PLUS D'INFORMATION CONTACTER<br>direction-generale@aube.fr"
+  },
+
+  "en": {
+    "navHome": "Home",
+    "navAbout": "About",
+    "navContact": "Contact",
+
+    "aboutTitle": "AUBE",
+    "heroTitle": "Accelerate your transformation.",
+
+    "aboutParagraph1": "We support companies, institutions, and organizations in their strategic and digital transformation by providing innovative solutions tailored to the challenges of their industries.",
+
+    "aboutParagraph2": "Our expertise is built on a multidisciplinary approach combining strategic consulting, technological innovation, business development, and operational support.",
+
+    "approachTitle": "Our Approach",
+
+    "approachIntro": "Every project is unique. Our approach is based on:",
+
+    "approach1": "Listening carefully to our clients' needs",
+    "approach2": "In-depth strategic analysis",
+    "approach3": "Practical and innovative solutions",
+    "approach4": "Personalized support",
+    "approach5": "Measurable results",
+
+    "approachConclusion": "We are committed to building long-lasting partnerships founded on trust, excellence, and innovation.",
+
+    "networkTitle": "Our International Network",
+
+    "networkText": "Through our network of international partners, we facilitate trade and collaboration between Europe, Africa, the Middle East, and Asia.",
+
+    "servicesTitle": "Our Areas of Expertise",
+
+    "services1": "Digital Health",
+    "services2": "Telemedicine Solutions",
+    "services3": "Hospital Information Systems",
+    "services4": "Medical Devices",
+    "services5": "Medical Physics and Imaging",
+    "services6": "Regulatory and Quality Support",
+    "services7": "Healthcare Innovation Projects",
+    "services8": "Connecting with Industrial Partners",
+
+    "servicesConclusion": "Our goal is to contribute to a healthcare system that is more efficient, more accessible, and focused on the patient.",
+
+    "partners": "Our Partners",
+
+    "contact": "Contact",
+
+    "lastname": "Last Name",
+    "firstname": "First Name",
+    "email": "Email Address",
+    "message": "Message",
+
+    "send": "Send",
+
+    "footerText": "FOR MORE INFORMATION CONTACT<br>direction-generale@aube.fr"
+}
+
+}
+
